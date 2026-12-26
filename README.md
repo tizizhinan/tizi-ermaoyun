@@ -1,4 +1,4 @@
-# 二猫云怎么样？2026 三网优化机场深度评测（附 8 折优惠码）
+# 二猫云怎么样？非常垃圾不要订阅！！！2026 三网优化机场深度评测（附 8 折优惠码）
 
 > 二猫云值不值得买？本文讲清三网优化到底是什么、六档套餐怎么选、AI 与流媒体实测、单节点 2.5Gbps 测速，以及专属 8 折优惠码 `TIZIZHINAN`。
 > **完整评测与实时测速表 → [tizizhinan.blog/brands/ermaoyun](https://tizizhinan.blog/brands/ermaoyun/)**
